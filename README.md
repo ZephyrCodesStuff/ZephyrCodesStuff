@@ -6,7 +6,7 @@
   <a href="https://github.com/ZephyrCodesStuff"><img src="https://img.shields.io/badge/GitHub-ZephyrCodesStuff-181717?style=flat-square&logo=github" alt="GitHub" /></a>
   <a href="https://zeph.work"><img src="https://img.shields.io/badge/Website-zeph.work-c15f3c?style=flat-square" alt="Website" /></a>
   <a href="mailto:noreply@zeph.work"><img src="https://img.shields.io/badge/Email-noreply%40zeph.work-6b665c?style=flat-square&logo=maildotru" alt="Email" /></a>
-  <a href="https://github.com/ZephyrCodesStuff/rf64"><img src="https://img.shields.io/badge/Status-Working%20on%20rf64-22c55e?style=flat-square" alt="Status" /></a>
+  <a href="https://github.com/ZephyrCodesStuff/rust-ps3"><img src="https://img.shields.io/badge/Working%20on-Porting%20Rust%20to%20the%20PS3-22c55e?style=flat-square" alt="Status" /></a>
 </p>
 <p align="center">
   <em>CompEng BSc Student · Building and securing software across the abstraction stack, from low-level firmware and binary reverse-engineering all the way up to scalable cloud systems. Sometimes I revive dead things: games, apps, hardware.</em>
